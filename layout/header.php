@@ -10,12 +10,12 @@ require_once($_SERVER['DOCUMENT_ROOT'] . '/includes/page-rights.php');
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kyrex.de</title>
-    <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://utensils.samwilliam.de/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="/css/style.css" />
-    <link rel="stylesheet" href="/assets/fontawesome/css/all.min.css" />
-    <link rel="stylesheet" href="/assets/ckeditor/ckeditor5.css" />
-    <link rel="stylesheet" href="/assets/ckeditor/ckeditor5-content.css" />
-    <link rel="stylesheet" href="/assets/highlight/styles/github.min.css" />
+    <link rel="stylesheet" href="https://utensils.samwilliam.de/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="https://utensils.samwilliam.de/ckeditor/ckeditor5.css" />
+    <link rel="stylesheet" href="https://utensils.samwilliam.de/ckeditor/ckeditor5-content.css" />
+    <link rel="stylesheet" href="https://utensils.samwilliam.de/highlight/styles/github.min.css" />
 
 </head>
 
